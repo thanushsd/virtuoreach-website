@@ -11,9 +11,7 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
           <div className="col-span-1 md:col-span-1">
             <Link to="/" className="flex items-center gap-3 mb-8 group">
-              <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M20 30C20 24.4772 24.4772 20 30 20H70C75.5228 20 80 24.4772 80 30V45C80 50.5228 75.5228 55 70 55H50L80 80H60L35 55H30C24.4772 55 20 50.5228 20 45V30Z" fill="#f97316"/>
-              </svg>
+              
               <span className="text-2xl font-black tracking-tighter uppercase">VirtuoReach</span>
             </Link>
             <p className="text-slate-400 text-base leading-relaxed mb-8 font-medium">

@@ -31,11 +31,11 @@ const About: React.FC = () => {
             className="w-full lg:w-1/2 relative"
           >
             <div className="absolute inset-0 bg-primary-500/20 blur-[120px] rounded-full pointer-events-none -z-10 animate-pulse"></div>
-            <img 
-              src="https://picsum.photos/seed/about-team-new/1000/1200" 
-              alt="Team collaborating" 
-              className="rounded-[4rem] shadow-[0_40px_100px_-20px_rgba(0,0,0,0.8)] border border-white/10 grayscale hover:grayscale-0 transition-all duration-1000"
-            />
+             <img 
+    src="dist/assets/images/abt.jpg" 
+    alt="Team collaborating" 
+    className="h-full w-full object-cover rounded-[4rem] shadow-[0_40px_100px_-20px_rgba(0,0,0,0.8)] border border-white/10  hover:grayscale-0 transition-all duration-1000"
+  />
           </motion.div>
         </div>
 
@@ -72,10 +72,10 @@ const About: React.FC = () => {
           <h2 className="text-5xl md:text-8xl font-black text-center mb-28 tracking-tighter">The Visionaries</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-14">
             {[
-              { name: 'Vinuka S.', role: 'Founder & CEO', img: 'https://i.pravatar.cc/600?u=alex' },
-              { name: 'Thanush D.', role: 'CTO', img: 'https://i.pravatar.cc/600?u=alex' },
-              { name: 'Thanush D.', role: 'CTO', img: 'https://i.pravatar.cc/600?u=alex' },
-              { name: 'Thanush D.', role: 'CTO', img: 'https://i.pravatar.cc/600?u=alex' }
+              { name: 'Vinuka S.', role: 'Founder & CEO', img: 'dist/assets/images/profile.jpg' },
+              { name: 'Thanush D.', role: 'CTO', img: 'dist/assets/images/profile.jpg' },
+              { name: 'Dharshana W.', role: 'Marketing Strategist', img: 'dist/assets/images/profile.jpg' },
+              { name: 'Matheesha T.', role: 'Designer', img: 'dist/assets/images/profile.jpg' }
               ].map((member, i) => (
               <motion.div 
                 key={i} 

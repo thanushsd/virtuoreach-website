@@ -1,6 +1,6 @@
 import React from 'react';
 import { SERVICES } from '../constants';
-import { CheckCircle2, ArrowRight, Zap, Target } from 'lucide-react';
+import { CheckCircle2, ArrowRight, Zap, Target, Link } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const fadeInUp = {
@@ -14,17 +14,22 @@ const Services: React.FC = () => {
   return (
     <div className="pt-48 pb-24">
       <div className="max-w-7xl mx-auto px-6">
+        {/* Header */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           className="text-center mb-32"
         >
-          <h1 className="text-6xl md:text-9xl font-black mb-10 tracking-tighter leading-none">Our Core <br /><span className="text-primary-500">Arsenal</span>.</h1>
+          <h1 className="text-6xl md:text-9xl font-black mb-10 tracking-tighter leading-none">
+            Our Core <br />
+            <span className="text-primary-500">Arsenal</span>.
+          </h1>
           <p className="text-2xl text-slate-400 max-w-3xl mx-auto leading-relaxed font-medium">
             Proprietary growth mechanisms and technical excellence engineered to outperform competitors.
           </p>
         </motion.div>
 
+        {/* Services Grid */}
         <div className="grid grid-cols-1 gap-24">
           {SERVICES.map((service, i) => (
             <motion.div 
@@ -35,16 +40,17 @@ const Services: React.FC = () => {
               transition={{ duration: 0.8 }}
               className={`flex flex-col ${i % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-20 items-center p-10 md:p-20 glass-panel rounded-[4rem] group hover:border-primary-500/20 transition-all duration-500`}
             >
+              {/* Image */}
               <div className="w-full lg:w-1/2 overflow-hidden rounded-[3rem] relative shadow-2xl h-full min-h-[400px]">
-  <div className="absolute inset-0 bg-primary-500/10 mix-blend-overlay group-hover:bg-primary-500/0 transition-all z-10"></div>
+                <div className="absolute inset-0 bg-primary-500/10 mix-blend-overlay group-hover:bg-primary-500/0 transition-all z-10"></div>
+                <img 
+                  src={service.image || `https://picsum.photos/seed/${service.id}/1200/900`} 
+                  alt={service.title} 
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                />
+              </div>
 
-  <img 
-    src={`https://picsum.photos/seed/${service.id}/1200/900`} 
-    alt={service.title} 
-    className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-  />
-</div>
-
+              {/* Content */}
               <div className="w-full lg:w-1/2">
                 <div className="w-20 h-20 bg-primary-500 rounded-3xl flex items-center justify-center text-white mb-10 group-hover:rotate-6 transition-transform shadow-lg shadow-primary-500/20">
                   <Zap size={40} />
@@ -53,6 +59,8 @@ const Services: React.FC = () => {
                 <p className="text-slate-400 text-md leading-relaxed mb-12 font-medium">
                   {service.description} We eliminate the guesswork by deploying data-backed strategies across your entire digital presence.
                 </p>
+
+                {/* Features */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-12">
                   {service.features.map((feature, idx) => (
                     <div key={idx} className="flex items-center gap-4 p-6 bg-slate-900/60 rounded-3xl border border-white/5 group-hover:bg-primary-500/5 group-hover:border-primary-500/10 transition-all">
@@ -61,18 +69,16 @@ const Services: React.FC = () => {
                     </div>
                   ))}
                 </div>
-                <button className="flex items-center gap-4 text-primary-500 text-xl font-black hover:gap-6 transition-all group/link border-b-2 border-primary-500/20 hover:border-primary-500 pb-2 self-start">
-                  Deep Dive Guide <ArrowRight size={28} className="group-hover/link:translate-x-1 transition-transform" />
-                </button>
+
+                {/* Deep Dive Guide Button */}
+                
               </div>
             </motion.div>
           ))}
         </div>
 
-        <motion.div 
-          {...fadeInUp}
-          className="mt-48 max-w-5xl mx-auto"
-        >
+        {/* VirtuoReach Edge */}
+        <motion.div {...fadeInUp} className="mt-48 max-w-5xl mx-auto">
           <h3 className="text-5xl font-black text-center mb-24 tracking-tighter">The VirtuoReach Edge</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             {[

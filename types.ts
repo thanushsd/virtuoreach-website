@@ -1,5 +1,8 @@
 
 export interface Service {
+  buttonText: string;
+  link: any;
+  image: string;
   id: string;
   title: string;
   description: string;
@@ -8,6 +11,8 @@ export interface Service {
 }
 
 export interface Project {
+  link: string;
+  buttonText: string;
   id: string;
   title: string;
   category: string;

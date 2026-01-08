@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
@@ -25,8 +24,17 @@ const Navbar: React.FC = () => {
   ];
 
   return (
-    <nav className={`fixed w-full z-50 transition-all duration-500 ${scrolled ? 'py-4 glass-panel border-b' : 'py-6 bg-transparent'}`}>
+    <nav
+      className={`
+        fixed w-full z-50
+        py-6
+        glass-panel border-b border-transparent
+        transition-[padding,border-color,background-color] duration-500
+        ${scrolled ? 'py-4 border-white/10 bg-slate-900/80 backdrop-blur-md' : 'bg-transparent'}
+      `}
+    >
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+        {/* Logo */}
         <Link to="/" className="flex items-center gap-3 group">
           <span className="text-2xl font-black tracking-tighter bg-clip-text text-transparent bg-gradient-to-r from-white via-white to-primary-400">
             VirtuoReach
@@ -45,8 +53,8 @@ const Navbar: React.FC = () => {
             >
               {link.name}
               {location.pathname === link.path && (
-                <motion.div 
-                  layoutId="nav-underline" 
+                <motion.div
+                  layoutId="nav-underline"
                   className="absolute bottom-0 left-0 right-0 h-0.5 bg-primary-500 rounded-full shadow-[0_0_8px_rgba(249,115,22,0.6)]"
                 />
               )}
@@ -69,11 +77,12 @@ const Navbar: React.FC = () => {
       {/* Mobile Menu */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden absolute top-full left-0 w-full glass-panel border-b"
+            transition={{ duration: 0.3 }}
+            className="md:hidden absolute top-full left-0 w-full glass-panel border-b border-white/10 backdrop-blur-md"
           >
             <div className="flex flex-col p-6 gap-4">
               {navLinks.map((link) => (

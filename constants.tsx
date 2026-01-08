@@ -1,5 +1,3 @@
-
-import React from 'react';
 import { Layout, Search, Code, Palette, TrendingUp, BarChart3, Globe, Zap, Cpu } from 'lucide-react';
 import { Service, Project, Testimonial } from './types';
 
@@ -9,28 +7,40 @@ export const SERVICES: Service[] = [
     title: 'Product Engineering',
     description: 'Engineering complex, scalable architectures and technical infrastructures for robust digital products.',
     icon: 'Cpu',
-    features: ['System Architecture', 'Cloud Infrastructure', 'API Ecosystems' , 'API Ecosystems']
+    features: ['Custom solutions', 'System Architecture', 'Cloud Infrastructure', 'API Ecosystems'],
+    image: 'dist/assets/images/pe.webp', // add actual image path
+    link: '/services/web-development',               // internal page link
+    buttonText: 'Explore Product Engineering'           // custom button text
   },
   {
     id: 'web-development',
     title: 'Web Development',
     description: 'High-performance, ultra-responsive web applications built using cutting-edge modern frameworks.',
     icon: 'Code',
-    features: ['React & Next.js', 'Custom E-commerce', 'Performance Optimization']
+    features: ['Wordpress & Webflow', 'E-commerce Solutions', 'React & Next.js'],
+    image: 'dist/assets/images/web.webp',
+    link: '/services/web-development',
+    buttonText: 'Explore Web Development'
   },
   {
     id: 'ui-ux-design',
     title: 'UI / UX Design',
     description: 'Human-centric interfaces engineered for maximum conversion and deep user engagement.',
     icon: 'Palette',
-    features: ['Visual Interface Design', 'UX Research', 'Rapid Prototyping']
+    features: ['Custom Interface Design', 'UX Research', 'Rapid Prototyping'],
+    image: 'dist/assets/images/ui.webp',
+    link: '/services/ui-ux-design',
+    buttonText: 'Explore UI/UX Design'
   },
   {
     id: 'digital-marketing-seo',
     title: 'Digital Marketing & SEO',
     description: 'Data-driven growth strategies and technical search optimization for total market dominance.',
     icon: 'TrendingUp',
-    features: ['Growth Hacking', 'Technical SEO Audit', 'Performance Ads']
+    features: ['Growth Hacking', 'Technical SEO Audit', 'Performance Ads'],
+    image: 'dist/assets/images/seo.webp',
+    link: 'https://virtuoreach.com/digital-marketing', // external link example
+    buttonText: 'Visit Digital Marketing'
   }
 ];
 
@@ -39,17 +49,20 @@ export const PROJECTS: Project[] = [
     id: '1',
     title: 'POS & ERP',
     category: 'Finance',
-    image: 'https://images.unsplash.com/photo-1551288049-bbda38a5f9a2?q=80&w=2070&auto=format&fit=crop',
-    description: 'End-to-end POS and ERP system development integrating inventory, sales, and customer management.'
+    image: 'dist/assets/images/pos.webp',
+    description: 'End-to-end POS and ERP system development integrating inventory, sales, and customer management.',
+    link: '/projects/pos-erp',        // internal project page
+    buttonText: 'Explore POS & ERP'   // custom button text
   },
   {
     id: '2',
     title: 'Sparkling Tours Website',
     category: 'Travel & Tourism',
-    image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop',
-    description: 'Responsive website redesign and booking system for a leading travel agency.'
-  },
-  
+    image: 'dist/assets/images/trav.jpg',
+    description: 'Responsive website redesign and booking system for a leading travel agency.',
+    link: 'https://sparklingtourslk.com', // external link
+    buttonText: 'Visit Sparkling Tours'
+  }
 ];
 
 export const TESTIMONIALS: Testimonial[] = [
@@ -68,5 +81,29 @@ export const TESTIMONIALS: Testimonial[] = [
     company: 'Global Stream',
     content: 'The technical SEO expertise at VirtuoReach helped us outrank our competitors in just 4 months.',
     avatar: 'https://i.pravatar.cc/150?u=james'
+  },
+  {
+    id: '3',
+    name: 'James Wilson',
+    role: 'Marketing Director',
+    company: 'Global Stream',
+    content: 'The technical SEO expertise at VirtuoReach helped us outrank our competitors in just 4 months.',
+    avatar: 'https://i.pravatar.cc/150?u=james3'
+  },
+  {
+    id: '4',
+    name: 'James Wilson',
+    role: 'Marketing Director',
+    company: 'Global Stream',
+    content: 'The technical SEO expertise at VirtuoReach helped us outrank our competitors in just 4 months.',
+    avatar: 'https://i.pravatar.cc/150?u=james4'
+  },
+  {
+    id: '5',
+    name: 'James Wilson',
+    role: 'Marketing Director',
+    company: 'Global Stream',
+    content: 'The technical SEO expertise at VirtuoReach helped us outrank our competitors in just 4 months.',
+    avatar: 'https://i.pravatar.cc/150?u=james5'
   }
 ];
