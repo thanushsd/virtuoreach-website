@@ -1,0 +1,9 @@
+
+{
+  "name": "VirtuoReach - Digital Marketing Agency",
+  "description": "A high-end, modern digital marketing agency website featuring glassmorphism design, advanced animations, and a focus on impactful growth solutions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
