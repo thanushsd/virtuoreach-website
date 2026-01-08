@@ -32,7 +32,7 @@ const About: React.FC = () => {
           >
             <div className="absolute inset-0 bg-primary-500/20 blur-[120px] rounded-full pointer-events-none -z-10 animate-pulse"></div>
              <img 
-    src="public/images/abt.jpg" 
+    src="/public/images/abt.jpg" 
     alt="Team collaborating" 
     className="h-full w-full object-cover rounded-[4rem] shadow-[0_40px_100px_-20px_rgba(0,0,0,0.8)] border border-white/10  hover:grayscale-0 transition-all duration-1000"
   />
