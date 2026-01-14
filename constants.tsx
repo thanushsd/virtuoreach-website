@@ -8,7 +8,7 @@ export const SERVICES: Service[] = [
     description: 'Engineering complex, scalable architectures and technical infrastructures for robust digital products.',
     icon: 'Cpu',
     features: ['Custom solutions', 'System Architecture', 'Cloud Infrastructure', 'API Ecosystems'],
-    image: '/public/images/pe.webp', // add actual image path
+    image: '/images/pe.webp', // add actual image path
     link: '/services/web-development',               // internal page link
     buttonText: 'Explore Product Engineering'           // custom button text
   },
@@ -18,7 +18,7 @@ export const SERVICES: Service[] = [
     description: 'High-performance, ultra-responsive web applications built using cutting-edge modern frameworks.',
     icon: 'Code',
     features: ['Wordpress & Webflow', 'E-commerce Solutions', 'React & Next.js'],
-    image: '/public/images/web.webp',
+    image: '/images/web.webp',
     link: '/services/web-development',
     buttonText: 'Explore Web Development'
   },
@@ -28,7 +28,7 @@ export const SERVICES: Service[] = [
     description: 'Human-centric interfaces engineered for maximum conversion and deep user engagement.',
     icon: 'Palette',
     features: ['Custom Interface Design', 'UX Research', 'Rapid Prototyping'],
-    image: '/public/images/ui.webp',
+    image: '/images/ui.webp',
     link: '/services/ui-ux-design',
     buttonText: 'Explore UI/UX Design'
   },
@@ -38,7 +38,7 @@ export const SERVICES: Service[] = [
     description: 'Data-driven growth strategies and technical search optimization for total market dominance.',
     icon: 'TrendingUp',
     features: ['Growth Hacking', 'Technical SEO Audit', 'Performance Ads'],
-    image: '/public/images/seo.webp',
+    image: '/images/seo.webp',
     link: 'https://virtuoreach.com/digital-marketing', // external link example
     buttonText: 'Visit Digital Marketing'
   }
@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
     id: '1',
     title: 'POS & ERP',
     category: 'Finance',
-    image: '/public/images/pos.webp',
+    image: '/images/pos.webp',
     description: 'End-to-end POS and ERP system development integrating inventory, sales, and customer management.',
     link: '/projects/pos-erp',        // internal project page
     buttonText: 'Explore POS & ERP'   // custom button text
@@ -58,7 +58,7 @@ export const PROJECTS: Project[] = [
     id: '2',
     title: 'Sparkling Tours Website',
     category: 'Travel & Tourism',
-    image: '/public/images/trav.jpg',
+    image: '/images/trav.jpg',
     description: 'Responsive website redesign and booking system for a leading travel agency.',
     link: 'https://sparklingtourslk.com', // external link
     buttonText: 'Visit Sparkling Tours'
