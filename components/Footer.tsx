@@ -63,7 +63,7 @@ const Footer: React.FC = () => {
         </div>
         
         <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] text-slate-500 font-black uppercase tracking-[0.2em]">
-          <p>© 2024 VirtuoReach Global Operations.</p>
+          <p>© Copyright 2026 Virtuo Reach. All Rights Reserved.</p>
           <div className="flex gap-10">
             <a href="#" className="hover:text-primary-400 transition-colors">Privacy</a>
             <a href="#" className="hover:text-primary-400 transition-colors">Terms</a>
