@@ -32,7 +32,7 @@ const About: React.FC = () => {
           >
             <div className="absolute inset-0 bg-primary-500/20 blur-[120px] rounded-full pointer-events-none -z-10 animate-pulse"></div>
              <img 
-    src="/public/images/abt.jpg" 
+    src="/images/abt.jpg" 
     alt="Team collaborating" 
     className="h-full w-full object-cover rounded-[4rem] shadow-[0_40px_100px_-20px_rgba(0,0,0,0.8)] border border-white/10  hover:grayscale-0 transition-all duration-1000"
   />
@@ -72,10 +72,10 @@ const About: React.FC = () => {
           <h2 className="text-5xl md:text-8xl font-black text-center mb-28 tracking-tighter">The Visionaries</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-14">
             {[
-              { name: 'Vinuka S.', role: 'Founder & CEO', img: '/public/images/profile.jpg' },
-              { name: 'Thanush D.', role: 'CTO', img: '/public/images/profile.jpg' },
-              { name: 'Dharshana W.', role: 'Marketing Strategist', img: '/public/images/profile.jpg' },
-              { name: 'Matheesha T.', role: 'Designer', img: '/public/images/profile.jpg' }
+              { name: 'Vinuka S.', role: 'Founder & CEO', img: '/images/profile.jpg' },
+              { name: 'Thanush D.', role: 'CTO', img: '/images/profile.jpg' },
+              { name: 'Dharshana W.', role: 'Marketing Strategist', img: '/images/profile.jpg' },
+              { name: 'Matheesha T.', role: 'Designer', img: '/images/profile.jpg' }
               ].map((member, i) => (
               <motion.div 
                 key={i} 
