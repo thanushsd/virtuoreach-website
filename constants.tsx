@@ -8,6 +8,7 @@ export const SERVICES: Service[] = [
     description: 'Engineering complex, scalable architectures and technical infrastructures for robust digital products.',
     icon: 'Cpu',
     features: ['Custom solutions', 'System Architecture', 'Cloud Infrastructure', 'API Ecosystems'],
+    image: '/public/images/pe.webp', // add actual image path
     image: '/images/pe.webp', // add actual image path
     link: '/services/web-development',               // internal page link
     buttonText: 'Explore Product Engineering'           // custom button text
