@@ -107,7 +107,7 @@ const Contact: React.FC = () => {
                 >
                   <div className="grid grid-cols-1 gap-10">
                     <div className="space-y-4">
-                      <label className="text-xs font-black text-slate-500 uppercase tracking-[0.3em] ml-2">Full Identity</label>
+                      <label className="text-xs font-black text-slate-500 uppercase tracking-[0.3em] ml-2">Name</label>
                       <input 
                         required
                         type="text" 
@@ -116,7 +116,7 @@ const Contact: React.FC = () => {
                       />
                     </div>
                     <div className="space-y-4">
-                      <label className="text-xs font-black text-slate-500 uppercase tracking-[0.3em] ml-2">Encrypted Email</label>
+                      <label className="text-xs font-black text-slate-500 uppercase tracking-[0.3em] ml-2">Email</label>
                       <input 
                         required
                         type="email" 
@@ -130,11 +130,11 @@ const Contact: React.FC = () => {
                     <label className="text-xs font-black text-slate-500 uppercase tracking-[0.3em] ml-2">Objective</label>
                     <div className="relative">
                       <select className="w-full bg-slate-800/40 border-2 border-white/5 rounded-[2rem] px-8 py-5 focus:outline-none focus:border-primary-500 transition-all text-slate-200 font-bold appearance-none cursor-pointer uppercase tracking-tight">
-                        <option>RAPID MARKET EXPANSION</option>
-                        <option>FULL REVENUE ACCELERATION</option>
-                        <option>TECHNICAL INFRASTRUCTURE OVERHAUL</option>
-                        <option>PERFORMANCE MARKETING AUDIT</option>
-                        <option>OTHER STRATEGIC PARTNERSHIP</option>
+                        <option>Web Design</option>
+                        <option>Product Development</option>
+                        <option>UI/UX Design</option>
+                        <option>Digital Marketing & SEO</option>
+                        <option>Other</option>
                       </select>
                       <div className="absolute right-8 top-1/2 -translate-y-1/2 pointer-events-none text-primary-500">
                         <ArrowRight size={24} />
