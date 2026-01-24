@@ -82,7 +82,7 @@ const Navbar: React.FC = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden absolute top-full left-0 w-full bg-slate-900 border-b border-white/10"
+            className="md:hidden absolute top-full left-0 w-full bg-slate-900 border-b border-white/10">
             <div className="flex flex-col p-6 gap-4">
               {navLinks.map((link) => (
                 <Link
