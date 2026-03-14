@@ -64,7 +64,7 @@ const About: React.FC = () => {
         </div>
 
         {/* Team Section */}
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
@@ -95,7 +95,7 @@ const About: React.FC = () => {
                 </div>
                 <h4 className="text-3xl font-black mb-2 tracking-tighter leading-none">{member.name}</h4>
                 <p className="text-primary-500 text-sm font-black uppercase tracking-[0.2em]">{member.role}</p>
-              </motion.div>
+              </motion.div> */}
             ))}
           </div>
         </motion.div>
